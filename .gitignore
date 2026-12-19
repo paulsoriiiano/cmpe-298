@@ -223,3 +223,6 @@ __marimo__/
 
 # Mac
 .DS_Store
+# camera-ready re-analysis: node deps and regenerable token-count files
+text_track/scripts/camera_ready/node_modules/
+text_track/results_regraded/camera_ready/*.jsonl

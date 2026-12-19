@@ -1,0 +1,4 @@
+cl100k_base for all models (submitted): n=11916 coef=-0.1303 OR=0.878 95% CI [0.782, 0.985] p=0.0269
+native tokenizers, Qwen template 154/209: n=11916 coef=-0.1464 OR=0.864 95% CI [0.773, 0.965] p=0.0097
+native tokenizers, Qwen template 159/214: n=11916 coef=-0.1463 OR=0.864 95% CI [0.774, 0.964] p=0.0091
+native tokenizers, Qwen template 164/219: n=11916 coef=-0.1475 OR=0.863 95% CI [0.773, 0.963] p=0.0084

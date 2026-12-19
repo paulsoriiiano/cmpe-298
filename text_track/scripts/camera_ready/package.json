@@ -1,0 +1,7 @@
+{
+  "name": "camera-ready-token-counts",
+  "private": true,
+  "type": "module",
+  "description": "Token counting for the ICSC 2027 camera-ready re-analyses (cl100k_base and o200k_base ranks ship inside js-tiktoken).",
+  "dependencies": { "js-tiktoken": "1.0.21" }
+}

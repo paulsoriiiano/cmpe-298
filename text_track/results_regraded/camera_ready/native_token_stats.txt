@@ -1,0 +1,10 @@
+Question tokens
+  cl100k_base (submitted proxy): n=1000 mean EN=89.75 mean ILO=165.52 aggregate ILO/EN=1.844
+  o200k_base (GPT-5.2):          n=1000 mean EN=89.08 mean ILO=145.44 aggregate ILO/EN=1.633
+  Qwen tokenizer, template (158, 213): n=1000 mean EN=94.08 mean ILO=155.60 aggregate ILO/EN=1.654
+  Qwen tokenizer, template (159, 214): n=1000 mean EN=93.08 mean ILO=154.60 aggregate ILO/EN=1.661
+  Qwen tokenizer, template (160, 215): n=1000 mean EN=92.08 mean ILO=153.60 aggregate ILO/EN=1.668
+Mean output tokens of reasoning calls (GPT-5.2: o200k of the visible response; Qwen: vLLM completion tokens)
+  GPT-5.2        A_EE=179  A_II=322  A_IE=199  A_EI=317   A_II/A_IE=1.62
+  Qwen3.6-27B    A_EE=591  A_II=982  A_IE=701  A_EI=1148   A_II/A_IE=1.40
+  Qwen-SEA-LION  A_EE=558  A_II=853  A_IE=644  A_EI=1024   A_II/A_IE=1.32
