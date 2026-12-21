@@ -1,4 +1,7 @@
 audited 280 | clean 231 | problem 49 | edited before release 15 | unchanged 34
 GPT-5.2        gap all 10.8 | excluding unchanged problem items 10.8 (n=966)
+               transfer penalty all 8.1 | audit-clean 6.1 [2.2, 10.0] (n=231) | problem items 12.2 (n=49)
 Qwen3.6-27B    gap all 26.0 | excluding unchanged problem items 25.9 (n=966)
+               transfer penalty all 13.0 | audit-clean 13.4 [8.7, 18.6] (n=231) | problem items 26.5 (n=49)
 Qwen-SEA-LION  gap all 21.5 | excluding unchanged problem items 21.1 (n=966)
+               transfer penalty all 13.0 | audit-clean 12.6 [8.2, 17.3] (n=231) | problem items 26.5 (n=49)

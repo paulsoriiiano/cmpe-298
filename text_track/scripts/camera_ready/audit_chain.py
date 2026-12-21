@@ -2,10 +2,11 @@
 
 280 audited items -> audit-clean (no flag, no note, naturalness >= 3) vs problem items (any flag, a note,
 naturalness <= 2, or no score). A problem item is 'unchanged' when its Ilokano question and answer are
-byte-identical in the audit sheet and the released dataset.jsonl. Prints the chain and the language gap
-(A_EE - A_II) with the unchanged problem items excluded.
+byte-identical in the audit sheet and the released dataset.jsonl. Prints the chain, the language gap
+(A_EE - A_II) with the unchanged problem items excluded, and the transfer penalty (A_EE - A_IE) on all items,
+on the audit-clean items (10,000-sample bootstrap 95% CI) and on the problem items (Reviewer 2, point 2).
 """
-import collections, csv, json
+import collections, csv, json, random
 from common import DATA, RUNS, DISPLAY
 
 rows = list(csv.DictReader(open(DATA / 'audit_sheet.csv', encoding='utf-8')))
@@ -29,12 +30,19 @@ unchanged = {r['id'].strip() for r in prob
              and r.get('answer_ilo', '') == ds[r['id'].strip()].get('answer_ilo', '')}
 print(f'audited {len(audited)} | clean {len(audited) - len(prob)} | problem {len(prob)} | '
       f'edited before release {len(prob) - len(unchanged)} | unchanged {len(unchanged)}')
+clean = [r['id'].strip() for r in audited if not problem(r)]
+problem_ids = [r['id'].strip() for r in prob]
 for mk, path in RUNS.items():
     acc = collections.defaultdict(dict)
     for l in open(path):
         r = json.loads(l)
-        if r['stage'] == 'reason' and r['condition_key'] in ('A_EE', 'A_II'):
-            acc[r['condition_key']][r['item_id']] = bool(r['is_correct'])
-    gap = lambda S: 100 * (sum(acc['A_EE'][i] for i in S) - sum(acc['A_II'][i] for i in S)) / len(S)
+        if r['stage'] == 'reason' and r['condition_key'] in ('A_EE', 'A_II', 'A_IE'):
+            acc[r['condition_key']][r['item_id']] = int(bool(r['is_correct']))
+    diff = lambda S, a, b: 100 * (sum(acc[a].get(i, 0) for i in S) - sum(acc[b].get(i, 0) for i in S)) / len(S)
     keep = [i for i in ds if i not in unchanged]
-    print(f'{DISPLAY[mk]:14s} gap all {gap(list(ds)):.1f} | excluding unchanged problem items {gap(keep):.1f} (n={len(keep)})')
+    print(f"{DISPLAY[mk]:14s} gap all {diff(list(ds), 'A_EE', 'A_II'):.1f} | excluding unchanged problem items "
+          f"{diff(keep, 'A_EE', 'A_II'):.1f} (n={len(keep)})")
+    rng = random.Random(0)
+    boot = sorted(diff([rng.choice(clean) for _ in clean], 'A_EE', 'A_IE') for _ in range(10000))
+    print(f"{'':14s} transfer penalty all {diff(list(ds), 'A_EE', 'A_IE'):.1f} | audit-clean {diff(clean, 'A_EE', 'A_IE'):.1f} "
+          f"[{boot[249]:.1f}, {boot[9749]:.1f}] (n={len(clean)}) | problem items {diff(problem_ids, 'A_EE', 'A_IE'):.1f} (n={len(problem_ids)})")
