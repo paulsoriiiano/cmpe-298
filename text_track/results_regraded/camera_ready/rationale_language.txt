@@ -1,0 +1,12 @@
+GPT-5.2        A_EE: n=1000 English 916 (91.6%), too short 81 (8.1%), mixed 3 (0.3%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/3 | mixed with more English than Tagalog: 3/3
+GPT-5.2        A_II: n=1000 Ilokano 987 (98.7%), too short 12 (1.2%), mixed 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/1 | mixed with more English than Tagalog: 1/1
+GPT-5.2        A_IE: n=1000 English 926 (92.6%), too short 71 (7.1%), mixed 3 (0.3%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/3 | mixed with more English than Tagalog: 3/3
+GPT-5.2        A_EI: n=1000 Ilokano 996 (99.6%), too short 3 (0.3%), mixed 1 (0.1%) | >=20% Tagalog function words: 1 | mixed that hit the token cap: 0/1 | mixed with more English than Tagalog: 1/1
+Qwen3.6-27B    A_EE: n=1000 English 999 (99.9%), mixed 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/1 | mixed with more English than Tagalog: 1/1
+Qwen3.6-27B    A_II: n=1000 Ilokano 969 (96.9%), mixed 30 (3.0%), too short 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 17/30 | mixed with more English than Tagalog: 30/30
+Qwen3.6-27B    A_IE: n=1000 English 999 (99.9%), mixed 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/1 | mixed with more English than Tagalog: 1/1
+Qwen3.6-27B    A_EI: n=938 Ilokano 855 (91.2%), mixed 82 (8.7%), English 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 57/82 | mixed with more English than Tagalog: 82/82
+Qwen-SEA-LION  A_EE: n=1000 English 999 (99.9%), mixed 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/1 | mixed with more English than Tagalog: 1/1
+Qwen-SEA-LION  A_II: n=1000 Ilokano 984 (98.4%), mixed 15 (1.5%), too short 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 10/15 | mixed with more English than Tagalog: 15/15
+Qwen-SEA-LION  A_IE: n=1000 English 999 (99.9%), mixed 1 (0.1%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 0/1 | mixed with more English than Tagalog: 1/1
+Qwen-SEA-LION  A_EI: n=978 Ilokano 944 (96.5%), mixed 34 (3.5%) | >=20% Tagalog function words: 0 | mixed that hit the token cap: 23/34 | mixed with more English than Tagalog: 34/34

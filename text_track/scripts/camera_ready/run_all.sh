@@ -15,3 +15,4 @@ python3 generation_checks.py  | tee "$OUT/generation_checks.txt"
 python3 stats.py              | tee "$OUT/native_token_stats.txt"
 python3 regress.py            | tee "$OUT/regression_native.txt"
 python3 audit_chain.py        | tee "$OUT/audit_chain.txt"
+python3 langcheck.py          # writes rationale_language.txt and the auditor sample
