@@ -1,0 +1,14 @@
+No-answer outputs vs outputs that hit the 2,048-token cap (reasoning calls)
+  GPT-5.2        A_EE: n=1000 no answer=  0 capped=  0 both=  0 no-answer-but-not-capped=0 capped-but-answered=0
+  GPT-5.2        A_II: n=1000 no answer=  0 capped=  0 both=  0 no-answer-but-not-capped=0 capped-but-answered=0
+  GPT-5.2        A_IE: n=1000 no answer=  0 capped=  0 both=  0 no-answer-but-not-capped=0 capped-but-answered=0
+  GPT-5.2        A_EI: n=1000 no answer=  0 capped=  0 both=  0 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen3.6-27B    A_EE: n=1000 no answer= 16 capped= 16 both= 16 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen3.6-27B    A_II: n=1000 no answer=195 capped=195 both=195 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen3.6-27B    A_IE: n=1000 no answer= 63 capped= 63 both= 63 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen3.6-27B    A_EI: n= 938 no answer=268 capped=268 both=268 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen-SEA-LION  A_EE: n=1000 no answer= 12 capped= 12 both= 12 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen-SEA-LION  A_II: n=1000 no answer=128 capped=128 both=128 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen-SEA-LION  A_IE: n=1000 no answer= 60 capped= 60 both= 60 no-answer-but-not-capped=0 capped-but-answered=0
+  Qwen-SEA-LION  A_EI: n= 978 no answer=220 capped=220 both=220 no-answer-but-not-capped=0 capped-but-answered=0
+GPT-5.2 completion tokens minus visible o200k tokens over 6600 calls: min=0 max=12; exactly 3 on 94.2%; distribution [(0, 2), (1, 18), (2, 212), (3, 6218), (4, 121), (5, 12), (6, 8), (7, 1), (8, 4), (9, 2), (10, 1), (12, 1)]

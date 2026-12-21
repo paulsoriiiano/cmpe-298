@@ -1,0 +1,14 @@
+GPT-5.2: API prompt tokens minus question tokens, per condition and stage
+  A_EE reason    o200k  distinct offsets=  1  modal=145 (100.0% of 1000)
+  A_EE reason    cl100k distinct offsets= 23  modal=145 (57.1% of 1000)
+  A_II reason    o200k  distinct offsets=  1  modal=200 (100.0% of 1000)
+  A_II reason    cl100k distinct offsets= 82  modal=192 (5.7% of 1000)
+  A_E0 direct    o200k  distinct offsets=  1  modal=93 (100.0% of 300)
+  A_E0 direct    cl100k distinct offsets= 18  modal=93 (59.7% of 300)
+  A_I0 direct    o200k  distinct offsets=  1  modal=113 (100.0% of 300)
+  A_I0 direct    cl100k distinct offsets= 57  modal=106 (6.0% of 300)
+  A_IE translate o200k  distinct offsets=  1  modal=88 (100.0% of 1000)
+  A_IE translate cl100k distinct offsets= 82  modal=80 (5.7% of 1000)
+  A_EI translate o200k  distinct offsets=  1  modal=113 (100.0% of 1000)
+  A_EI translate cl100k distinct offsets= 23  modal=113 (57.1% of 1000)
+Qwen3.6-27B vs Qwen-SEA-LION: identical prompt counts on 4813 of 4813 calls with identical input text
